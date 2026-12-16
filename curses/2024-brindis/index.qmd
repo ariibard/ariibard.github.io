@@ -21,4 +21,4 @@ You can explore the welcome presentation at the following link (or view it direc
 
 ![](participantes.jpg){fig-align="center"}
 
-## [🔗 Accedé al repositorio con todas las presentaciones](https://github.com/ariibard/2024-12-20-welcome)
+## [🔗 Access the repository with all the presentations](https://github.com/ariibard/2024-12-20-welcome)

@@ -1,0 +1,22 @@
+---
+title: "Build Your CV in Positron"
+author: "Ariana Bardauil"
+date: "2026-03-19"
+categories: [Workshop, R]
+page-layout: article
+---
+
+## Description
+
+Hands-on session organized by **R en Buenos Aires** where we learned to use **Positron**, Posit's new IDE, while building a reproducible CV with **Quarto and Typst**. The workshop walked step by step through structuring personal information and generating a modern CV that is easy to update, with no prior experience required.
+
+📅 Thursday, March 19, 2026 – 6:30 p.m.
+🌐 Online event
+
+---
+
+## Resources
+
+- 📌 [Materials](https://ariibard.github.io/taller_arma_tu_cv_con_positron/)
+
+---

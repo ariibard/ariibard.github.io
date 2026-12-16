@@ -1,0 +1,23 @@
+---
+title: "R in Action: Web Scraping with {rvest}"
+author: "Ariana Bardauil"
+date: "2025-11-10"
+categories: [Workshop, R]
+image: "imagen.png"
+page-layout: article
+---
+
+## Description
+
+Hands-on workshop at **Campus Party**, where we explored web scraping with the `{rvest}` R package and learned how to extract and process information from websites automatically.
+
+📅 Monday, November 10 – 11 a.m.
+📍 Costa Salguero, Buenos Aires
+
+---
+
+## Resources
+
+- 🖥️ [View presentation](https://ariibard.github.io/R-enBA-webscrapping/)
+
+---

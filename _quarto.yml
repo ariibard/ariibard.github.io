@@ -37,7 +37,7 @@ website:
         icon: house-door-fill
         text: " "
         
-      - text: Sobre mi
+      - text: Sobre mí
         file: about_es.qmd
 
 

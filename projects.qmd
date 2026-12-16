@@ -6,7 +6,7 @@ title-block-banner: "#fff"
 page-layout: full
 css: estilos/proyectos.css
 ---
-::: {.btn-group role="group" aria-label="About".center}
+::: {.btn-group role="group" aria-label="About" .center}
 <a href="projects.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="proyectos.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
 :::
 
@@ -31,7 +31,7 @@ Co-organizer of the local community that promotes the use of R for data science 
 
 A project that analyzes digital media discourse and public agenda using text mining.
 
-<a href="https://www.dicenlosmedios.com" target="_blank"><i class="bi bi-globe"></i></a>
+<a href="https://dicenlosmedios.com.ar" target="_blank"><i class="bi bi-globe"></i></a>
 <a href="https://www.linkedin.com/company/dicenlosmedios" target="_blank"><i class="bi bi-linkedin"></i></a>
 :::
 

@@ -6,13 +6,13 @@ categories: [Docencia, R]
 image: "imagen.jpg"
 ---
 
-A a lo largo de esta jornada abordaremos el uso de R para las ciencias sociales. **No se requiere experiencia previa en programación ni análisis de datos,** ya que este taller está diseñado para todxs, desde principiantes hasta aquellos con cierta experiencia.
+A lo largo de esta jornada abordaremos el uso de R para las ciencias sociales. **No se requiere experiencia previa en programación ni análisis de datos,** ya que este taller está diseñado para todxs, desde principiantes hasta aquellos con cierta experiencia.
 
 🤔 **¿Por qué R?** R es un lenguaje de programación ampliamente utilizado en la ciencia de datos, estadísticas y análisis de datos. En las ciencias sociales, R puede ser una herramienta invaluable para explorar datos, identificar patrones, y comunicar tus hallazgos de manera efectiva estudies la carrera que estudies.
 
-**Podes acceder al repositorio [acá](https://github.com/ariibard/R-para-Ciencias-Sociales)**. Allí vamos a estar subiendo los archivos y documentos del curso.
+**Podés acceder al repositorio [acá](https://github.com/ariibard/R-para-Ciencias-Sociales)**. Allí vamos a estar subiendo los archivos y documentos del curso.
 
-➡️ Este taller es organizado por el proyecto de investigación *"La trama territorial de programas sociales en el conurbano bonaerense: entre nación, municipios y organizaciones sociales (2015-2023)" r*adicado en el Departamento de Derecho y Ciencia Política de la **Universidad Nacional de La Matanza** (UNLaM).
+➡️ Este taller es organizado por el proyecto de investigación *"La trama territorial de programas sociales en el conurbano bonaerense: entre nación, municipios y organizaciones sociales (2015-2023)"* radicado en el Departamento de Derecho y Ciencia Política de la **Universidad Nacional de La Matanza** (UNLaM).
 
 ## Invitación
 

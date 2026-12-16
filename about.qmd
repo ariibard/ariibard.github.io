@@ -3,6 +3,7 @@ title: "Hi, I'm Ari!"
 listing:
   contents: 
     - /publications
+    - /curses
   template: estilos/listing.ejs
   sort: "date desc"
   type: default
@@ -12,7 +13,7 @@ listing:
   categories: false
   sort-ui: false
   filter-ui: false
-  max-items: 3
+  max-items: 5
   feed: false
 page-layout: full
 title-block-banner: false
@@ -22,11 +23,11 @@ title-block-banner: false
 <a href="about.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button> </a> <a href="about_es.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button> </a>
 :::
 
-**I'm a political scientist specialized in data science**, with postgraduate training in statistics and technical experience in analyzing social and health data. I’m currently pursuing a **Master’s degree in Statistical Information Generation and Analysis (UNTREF)** and a **Specialization in Remote Sensing and GIS (UNLu)**.
+**I'm a political scientist specialized in data science**, with postgraduate training in statistics and technical experience in analyzing social and health data. I’ve submitted my thesis for the **Master’s degree in Statistical Information Generation and Analysis (UNTREF)** and I’m pursuing a **Specialization in Remote Sensing and GIS (UNLu)**.
 
 My work combines the design and implementation of analytical solutions using **R**, **Python**, and **SQL**, applied to complex data processing, report automation, and data visualization. I’ve developed interactive dashboards and **Shiny apps**, as well as **text mining tools** for media and public policy analysis.
 
-I currently work as a **data analyst** at the *Ministry of Health of the City of Buenos Aires* and as a **university lecturer** in text mining and social demography.
+I currently work as a **senior data analyst** at the *Ministry of Health of the City of Buenos Aires* and as a **university lecturer** in text mining and social demography.
 
 I’m also actively involved in research and science communication projects, and I coordinate initiatives such as the [**Social Innovation Hub**](https://nucleodeinnovacionsocial.com.ar/) and [*Dicen los Medios*.](https://dicenlosmedios.com.ar/)
 
@@ -34,7 +35,7 @@ I’m also actively involved in research and science communication projects, and
 
 ------------------------------------------------------------------------
 
-## Publications
+## Latest contributions
 
 ::: {#publications}
 :::

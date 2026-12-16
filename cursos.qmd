@@ -1,5 +1,5 @@
 ---
-title: Cursos talleres & charlas
+title: Cursos, talleres y charlas
 description: En esta sección comparto algunas de las charlas, cursos y talleres en los que participé, junto con materiales que suelo armar para acompañar esos espacios. La mayoría están disponibles en GitHub.
 home: true
 listing:

@@ -9,7 +9,7 @@ Throughout this session, we will explore the use of R in the social sciences. No
 
 🤔 Why R? R is a programming language widely used in data science, statistics, and data analysis. In the social sciences, R can be an invaluable tool for exploring data, identifying patterns, and effectively communicating your findings — regardless of your field of study.
 
-You can access the repository here. We will be uploading course files and materials there.
+**You can access the repository [here](https://github.com/ariibard/R-para-Ciencias-Sociales)**. We will be uploading course files and materials there.
 
 ➡️ This workshop is organized by the research project "The territorial fabric of social programs in Greater Buenos Aires: between the nation, municipalities, and social organizations (2015–2023)," based in the Department of Law and Political Science at the National University of La Matanza (UNLaM).
 
@@ -17,7 +17,7 @@ You can access the repository here. We will be uploading course files and materi
 
 ![](flyer.jpeg)
 
-## Presentación
+## Presentation
 
 ::: {style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
  padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
@@ -26,8 +26,8 @@ You can access the repository here. We will be uploading course files and materi
     src="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAFyTvpIkSM&#x2F;view?embed" allowfullscreen="allowfullscreen" allow="fullscreen"> </iframe>
 :::
 
-<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAFyTvpIkSM&#x2F;view?utm_content=DAFyTvpIkSM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">R para ciencias sociales</a> de Ariana Bardauil
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAFyTvpIkSM&#x2F;view?utm_content=DAFyTvpIkSM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">R para ciencias sociales</a> by Ariana Bardauil
 
-<a href="https://rpubs.com/arianabard/taller-r-para-cientistas-sociales"> <button type="button" class="btn btn-primary float-end btn-sm">Accedé al material</button></a>
+<a href="https://rpubs.com/arianabard/taller-r-para-cientistas-sociales"> <button type="button" class="btn btn-primary float-end btn-sm">Access the materials</button></a>
 
 <br>

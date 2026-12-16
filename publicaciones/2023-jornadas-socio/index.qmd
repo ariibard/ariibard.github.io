@@ -1,5 +1,5 @@
 ---
-title: "Jornadas de sociología de la UBA 2023 - SAAP: Análisis del discurso: Similitudes y diferencias en discursos vinculados a educación entre candidatos a presidente y diarios digitales en Argentina entre abril 2022 y abril 2023"
+title: "Jornadas de Sociología de la UBA 2023: Análisis del discurso: Similitudes y diferencias en discursos vinculados a educación entre candidatos a presidente y diarios digitales en Argentina entre abril 2022 y abril 2023"
 author: "Ariana Bardauil"
 date: "2023-11-06"
 categories: [Academia, NLP]
@@ -16,7 +16,7 @@ Para tal fin, se llevará a cabo un análisis del discurso de dichos políticos 
 
 Palabras clave: Medios, agenda setting, ciencia de datos, elecciones.
 
-Por **Ariana Bardauil**, y **Joaquín Lovizio Ramos**
+Por **Ariana Bardauil** y **Joaquín Lovizio Ramos**
 
 <a href="https://drive.google.com/file/d/1-e3VCklhHFr3tV4Rjhly679dOo7jBJzF/view?usp=sharing"> <button type="button" class="btn btn-primary float-end btn-sm">Accedé a la ponencia</button></a>
 

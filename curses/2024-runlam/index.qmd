@@ -6,7 +6,7 @@ categories: [workshop, R]
 image: "image.png"  
 ---
 
-> **Workshop organized by the Social Demography Chair of the Political Science program at UNLaM, the [Núcleo de Innovación Social](https://www.nucleodeinnovacion.com/), and [R en Buenos Aires](https://renbaires.github.io/).**
+> **Workshop organized by the Social Demography Chair of the Political Science program at UNLaM, the [Núcleo de Innovación Social](https://nucleodeinnovacionsocial.com.ar/), and [R en Buenos Aires](https://renbaires.github.io/).**
 
 **Workshop materials available at: [r-unlam.netlify.app](https://r-unlam.netlify.app/)**
 

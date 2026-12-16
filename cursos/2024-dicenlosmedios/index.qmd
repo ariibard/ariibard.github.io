@@ -6,9 +6,9 @@ categories: [dicen los medios, NLP, charla]
 image: "participantes.jpg"
 ---
 
-Participamos en el Meetup Big Data, medios digitales y código abierto qué tuvo por objetivo contar el trabajo que realizamos desde Dicen los Medios con R, Python, JavaScript & Go.
+Participamos en el Meetup Big Data, medios digitales y código abierto que tuvo por objetivo contar el trabajo que realizamos desde Dicen los Medios con R, Python, JavaScript & Go.
 
-**Presentamos el trabajo de [Dicen Los Medios](www.dicenlosmedios.com.ar) (dlm), un equipo interdisciplinario y autogestionado que utiliza desde R hasta Golang, pasando por Javascript y Python, para el análisis de medios de comunicación y redes sociales, con un enfoque en la minería de texto.**
+**Presentamos el trabajo de [Dicen Los Medios](https://dicenlosmedios.com.ar) (dlm), un equipo interdisciplinario y autogestionado que utiliza desde R hasta Golang, pasando por Javascript y Python, para el análisis de medios de comunicación y redes sociales, con un enfoque en la minería de texto.**
 
 Teniendo en cuenta el contexto de desinformación, fakenews y clickbait actual, desde dlm buscamos echar luz sobre la producción de sentido y aportar al debate sobre qué lugar ocupa el periodismo. Para eso recopilamos, procesamos y analizamos qué, cuánto y cómo publican los principales medios digitales de Argentina.
 

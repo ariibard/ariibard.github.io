@@ -1,6 +1,6 @@
 ---
 title: "Changes and Continuities in Argentina's Ministry of Social Development (2015–2019) During the Cambiemos Administration"
-author: "Guadalupe Mercado & Ariana Bardauil"
+author: "Ariana Bardauil & Guadalupe Mercado"
 date: "2023-08-14"
 categories: [Academia]
 image: "imagen.png"

@@ -1,5 +1,5 @@
 ---
-title: "UBA Sociology Conference 2023 – SAAP: Discourse Analysis — Similarities and Differences in Education-Related Narratives Between Presidential Candidates and Digital News Outlets in Argentina (April 2022 – April 2023)"
+title: "UBA Sociology Conference 2023: Discourse Analysis — Similarities and Differences in Education-Related Narratives Between Presidential Candidates and Digital News Outlets in Argentina (April 2022 – April 2023)"
 author: "Ariana Bardauil"
 date: "2023-11-06"
 categories: [Academia, NLP]

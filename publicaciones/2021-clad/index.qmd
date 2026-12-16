@@ -6,7 +6,7 @@ categories: [Academia]
 image: "imagen.png"
 ---
 
-> Hallazgos Y experiencias acerca del empleo público nacional en situación de pandemia en Argentina, 2020-2021: abordajes para el diseño del empleo público del futuro
+> Hallazgos y experiencias acerca del empleo público nacional en situación de pandemia en Argentina, 2020-2021: abordajes para el diseño del empleo público del futuro
 
 Por **Ariana Bardauil**, **Gabriela Gutierrez** y **Mauro Chilliuti**
 

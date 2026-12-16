@@ -2,6 +2,8 @@
   {
     "listing": "/curses.html",
     "items": [
+      "/curses/2026-cv-positron/index.html",
+      "/curses/2025-webscrapping/index.html",
       "/curses/2025-r-medicine/index.html",
       "/curses/2025-mastering-shiny-chapter/index.html",
       "/curses/2025-uflo-text-mining/index.html",
@@ -15,13 +17,23 @@
   {
     "listing": "/about.html",
     "items": [
+      "/curses/2026-cv-positron/index.html",
       "/publications/2026-fecundidad/index.html",
+      "/curses/2025-webscrapping/index.html",
       "/publications/2025-autolesiones/index.html",
       "/publications/2025-recupero-de-gastos/index.html",
       "/publications/2025-PDD/index.html",
+      "/curses/2025-r-medicine/index.html",
+      "/curses/2025-mastering-shiny-chapter/index.html",
+      "/curses/2025-uflo-text-mining/index.html",
+      "/curses/2025-mastering-shiny-welcome/index.html",
+      "/curses/2024-brindis/index.html",
+      "/curses/2024-dicenlosmedios/index.html",
       "/publications/2024-latinr/index.html",
+      "/curses/2024-runlam/index.html",
       "/publications/2024-jaiio/index.html",
       "/publications/2023-tablero-dicen-los-medios/index.html",
+      "/curses/2023-rparacientistassociales/index.html",
       "/publications/2023-tablero-salud/index.html",
       "/publications/2023-jornadas-socio/index.html",
       "/publications/2022-guia-transparencia/index.html",
@@ -37,9 +49,9 @@
   {
     "listing": "/about_es.html",
     "items": [
-      "/cursos/2025-webscrapping/index.html",
-      "/publicaciones/2026-fecundidad/index.html",
       "/cursos/2026-cv-positron/index.html",
+      "/publicaciones/2026-fecundidad/index.html",
+      "/cursos/2025-webscrapping/index.html",
       "/publicaciones/2025-autolesiones/index.html",
       "/publicaciones/2025-recupero-de-gastos/index.html",
       "/publicaciones/2025-PDD/index.html",
@@ -69,8 +81,8 @@
   {
     "listing": "/cursos.html",
     "items": [
-      "/cursos/2025-webscrapping/index.html",
       "/cursos/2026-cv-positron/index.html",
+      "/cursos/2025-webscrapping/index.html",
       "/cursos/2025-r-medicine/index.html",
       "/cursos/2025-mastering-shiny-chapter/index.html",
       "/cursos/2025-uflo-text-mining/index.html",

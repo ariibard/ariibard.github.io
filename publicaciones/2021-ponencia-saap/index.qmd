@@ -6,13 +6,13 @@ categories: [Academia, NLP]
 image: "imagen.png"
 ---
 
-> La lupa digital sobre los precandidatos de la Provincia de Buenos Aires y CABA a diputados nacionales". Análisis del tratamiento de medios digitales entre marzo y septiembre"[^1]
+> La lupa digital sobre los precandidatos de la Provincia de Buenos Aires y CABA a diputados nacionales. Análisis del tratamiento de medios digitales entre marzo y septiembre[^1]
 
 [^1]: Ponencia preparada para el XV Congreso Nacional de Ciencia Política "La democracia en tiempos de desconfianza e incertidumbre global. Acción colectiva y politización de las desigualdades en la escena pública", organizado por la Sociedad Argentina de Análisis Político y la Universidad Nacional de Rosario, Rosario, 10 al 13 de noviembre de 2021.
 
 Por **Ariana Bardauil**, **Joaquín Lovizio Ramos** y **Manuel Iglesias**
 
-Tecnicas de Webscrapping y Data Mining
+Técnicas de web scraping y data mining
 
 ### Resumen
 
