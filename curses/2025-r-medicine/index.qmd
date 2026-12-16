@@ -2,7 +2,7 @@
 title: Optimizing Public Healthcare Cost Recovery with R — R/Medicine 2025
 description: Talk presented at R/Medicine 2025
 date: "2025-06-14"
-categories: [Health, Cost Recovery, R]
+categories: [Talk, Health, R]
 image: "imagen.png"
 page-layout: full
 title-block-banner: "#fff"

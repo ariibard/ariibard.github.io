@@ -2,7 +2,7 @@
 title: Optimización del Recupero de Gastos en Salud Pública con R — R/Medicine 2025
 description: Presentación realizada para R Medicine
 date: "2025-06-14"
-categories: [Salud, Recupero de Gastos, R]
+categories: [Charla, Salud, R]
 image: "imagen.png"
 page-layout: full
 title-block-banner: "#fff"

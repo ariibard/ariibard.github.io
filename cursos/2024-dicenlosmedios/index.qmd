@@ -2,7 +2,7 @@
 title: "Big data, medios digitales y autogestión: cómo trabajar con millones de noticias"
 author: "Manuel Iglesias, Joaquín Lovizio Ramos, Ariana Bardauil, Santiago Marta y Sofía Rubinstein"
 date: "2024-12-02"
-categories: [dicen los medios, NLP, charla]
+categories: [Charla, NLP]
 image: "participantes.jpg"
 ---
 

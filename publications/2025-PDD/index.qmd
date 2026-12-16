@@ -2,7 +2,7 @@
 title: "Access to Sensitive Information in the Government of Buenos Aires City: Developing Procedures for the Use of Health Data in Management Areas"
 author: "Ariana Bardauil, María Cecilia Palermo & María Belén Islas"
 date: "2025-09-10"
-categories: [Academia, Health]
+categories: [Academia, Health, Sensitive data]
 image: "imagen.png"
 page-layout: article
 ---

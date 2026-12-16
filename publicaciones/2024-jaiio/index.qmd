@@ -2,7 +2,7 @@
 title: "Estrategias y procedimientos de protección de datos personales en productos que contienen información sanitaria"
 author: "Maria Cecilia Palermo, Ariana Bardauil, Maria Cristina Nanton, Sabrina Laura López, María Belén Islas"
 date: "2024-10-10"
-categories: [datos sensibles, salud, Acceso a la información pública]
+categories: [Academia, Salud, Datos sensibles]
 image: "jaiio.jpg"
 page-layout: article
 ---

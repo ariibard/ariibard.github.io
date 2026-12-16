@@ -27,3 +27,11 @@
 - cv.qmd: los botones apuntan a tus CVs viejos (Canva y cv-en.pdf). Conviene actualizarlos.
 - La carpeta .quarto/ está subida al repo aunque figura en .gitignore. Se puede borrar con `git rm -r --cached .quarto`.
 - Email de R en Buenos Aires en proyectos: renbairesl@gmail.com. Fijate que no sea un error de tipeo.
+
+# Renovación visual (segunda tanda)
+- Color principal verde petróleo (#0F6E6E), el mismo del CV, en links, botones, títulos y categorías. Se cambia desde `$color-main` en styles.scss.
+- Inicio: presentación nueva con las mismas palabras del CV y tres tarjetas (Datos de salud, Minería de texto, Docencia) que llevan a cada sección filtrada.
+- Selector de idioma chico "ES · EN" en lugar de los botones grandes, en todas las páginas.
+- Sitio en español con `lang: es` (fechas y "Todas" en español). Las páginas en inglés quedan con `lang: en`.
+- Categorías unificadas. Cursos: Taller, Charla, Curso + tema (R, Shiny, Quarto, NLP, Salud, Comunidad). Publicaciones: Academia, Salud, Datos sensibles, NLP, Transparencia, Políticas públicas, Demografía.
+- Los trabajos de la maestría (Google Play, intención de voto, cobertura de salud) pasaron de Publicaciones a una sección nueva en Proyectos: carpetas `maestria/` y `master/`.

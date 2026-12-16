@@ -2,7 +2,7 @@
 title: "Federal Guide on Proactive Transparency"
 author: "Transparency Commission of the Federal Council for Transparency"
 date: "2023-10-15"
-categories: [Proactive transparency, Public policy, Federalism]
+categories: [Transparency, Public policy]
 page-layout: article
 ---
 

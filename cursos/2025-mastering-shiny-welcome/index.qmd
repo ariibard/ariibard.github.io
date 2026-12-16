@@ -2,7 +2,7 @@
 title: Club de lectura Mastering Shiny
 description: Presentación de bienvenida al club de lectura organizado por R-Ladies Buenos Aires y R en Buenos Aires, en torno al libro Mastering Shiny de Hadley Wickham.
 date: "2025-03-05"
-categories: [quarto,shiny,comunidad]
+categories: [Charla, Shiny, Comunidad]
 image: "ppt.png"
 ---
 

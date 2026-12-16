@@ -2,7 +2,7 @@
 title: User Feedback — Talk presented at the Mastering Shiny Book Club
 description: Betsy Cohen & Ariana Bardauil
 date: "2025-04-07"
-categories: [ShinyApps]
+categories: [Talk, Shiny, Community]
 image: "imagen.png"
 page-layout: full
 title-block-banner: "#fff"

@@ -1,13 +1,20 @@
 ---
+lang: en
 title: Projects
 description: Some of the projects and communities I've been involved with.
 home: true
 title-block-banner: "#fff"
 page-layout: full
 css: estilos/proyectos.css
+listing:
+  contents:
+    - /master
+  template: estilos/listing.ejs
+  sort: "date desc"
+  categories: false
 ---
-::: {.btn-group role="group" aria-label="About" .center}
-<a href="projects.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="proyectos.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="proyectos.html">ES</a> · <a href="projects.html" class="active">EN</a>
 :::
 
 <br>
@@ -49,3 +56,9 @@ Coordination and strategy design for the development of innovation projects with
 
 :::
 
+## Master's projects
+
+Projects I did during the Master's in Statistical Information Generation and Analysis (UNTREF).
+
+::: {#listing-listing}
+:::

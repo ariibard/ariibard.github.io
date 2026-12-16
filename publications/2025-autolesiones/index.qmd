@@ -2,7 +2,7 @@
 title: "Detection of Patients with Self-Injuries and Suicide Attempts in the Electronic Registration System of Public Health Providers in Buenos Aires City and Preliminary Evaluation of Timely Care"
 author: "Ariana Bardauil, Alejandro Blumenfeld, Florencia Faretta, Carolina Mengoni Goñalons, Rocío Porro, Franca Salerno & Carmín Zangari"
 date: "2025-10-21"
-categories: [Academia, Health]
+categories: [Academia, Health, NLP]
 image: "imagen.png"
 page-layout: article
 ---

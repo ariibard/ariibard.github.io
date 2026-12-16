@@ -15,16 +15,24 @@ about:
       href: mailto:arianabardauil@gmail.com
 ---
 
-Lic. en Ciencia Política especializada en Ciencia de Datos 🇦🇷
-
-Docente universitaria en [**UNLaM**](https://www.unlam.edu.ar/), [**UBA**](https://www.sociales.uba.ar/posgrados/paecis/) & [**UFLO**](https://www.uflouniversidad.edu.ar/).
-
-Coorganizadora de [R en Buenos Aires](https://renbaires.github.io/) y coordinadora del [Núcleo de Innovación Social](https://nucleodeinnovacionsocial.com.ar/)
-
-::: {.btn-group role="group" aria-label="About"}
-<a href="index_en.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="index.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="index.html" class="active">ES</a> · <a href="index_en.html">EN</a>
 :::
 
+::: {.home-lead}
+**Analista de datos sr.** en el Ministerio de Salud de la Ciudad de Buenos Aires y **docente universitaria**.
+
+Trabajo con datos de salud en el Estado: con R y SQL convierto la historia clínica electrónica en información útil para la gestión sanitaria. Doy clases de análisis de datos y minería de texto en la [UBA](https://www.sociales.uba.ar/posgrados/paecis/), la [UFLO](https://www.uflouniversidad.edu.ar/) y la [UNLaM](https://www.unlam.edu.ar/), y organizo [R en Buenos Aires](https://renbaires.github.io/).
+:::
+
+```{=html}
+<div class="home-cards">
+<a class="home-card" href="publicaciones.html#category=Salud"><div class="home-card-title">Datos de salud</div><div class="home-card-text">Historia clínica electrónica, indicadores de gestión y protección de datos sensibles.</div></a>
+<a class="home-card" href="publicaciones.html#category=NLP"><div class="home-card-title">Minería de texto</div><div class="home-card-text">Análisis de medios y texto libre con R, del scraping a las apps en Shiny.</div></a>
+<a class="home-card" href="cursos.html"><div class="home-card-title">Docencia</div><div class="home-card-text">Cursos, talleres y charlas, con todos los materiales en GitHub.</div></a>
+</div>
+```
+
 ::: {style="text-align: right"}
-[Ver más →](about_es.html)
+[Más sobre mí →](about_es.html)
 :::

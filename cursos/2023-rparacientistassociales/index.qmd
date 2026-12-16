@@ -2,7 +2,7 @@
 title: "R para Cientistas Sociales: Taller de R en la Universidad Nacional de La Matanza"
 author: "Ariana Bardauil"
 date: "2023-11-23"
-categories: [Docencia, R]
+categories: [Taller, R]
 image: "imagen.jpg"
 ---
 

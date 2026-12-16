@@ -1,4 +1,5 @@
 ---
+lang: en
 title: Courses, Workshops & Talks
 description: In this section, I share some of the talks, courses, and workshops I’ve participated in, along with materials I usually prepare to accompany those spaces. Most of them are available on GitHub.
 home: true
@@ -16,8 +17,8 @@ toc-title: Contents
 css: estilos/proyectos.css
 ---
 
-::: {.btn-group role="group" aria-label="About" .center}
-<a href="curses.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="cursos.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="cursos.html">ES</a> · <a href="curses.html" class="active">EN</a>
 :::
 
 ::: {#cursos}

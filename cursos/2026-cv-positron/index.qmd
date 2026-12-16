@@ -2,7 +2,7 @@
 title: "Armá tu CV en Positron"
 author: "Ariana Bardauil"
 date: "2026-03-19"
-categories: [Taller, R]
+categories: [Taller, R, Quarto]
 page-layout: article
 ---
 

@@ -2,7 +2,7 @@
 title: Mastering Shiny Book Club  
 description: Welcome presentation for the book club organized by R-Ladies Buenos Aires and R en Buenos Aires, based on the book *Mastering Shiny* by Hadley Wickham.  
 date: "2025-03-05"  
-categories: [quarto, shiny, community]  
+categories: [Talk, Shiny, Community]
 image: "ppt.png"  
 ---
 

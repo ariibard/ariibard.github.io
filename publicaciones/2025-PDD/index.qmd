@@ -2,7 +2,7 @@
 title: "Acceso a información sensible en el Gobierno de la Ciudad Autónoma de Buenos Aires (GCABA): elaboración de procedimientos para el uso de datos sanitarios en áreas de gestión"
 author: "Ariana Bardauil, María Cecilia Palermo & María Belén Islas"
 date: "2025-09-10"
-categories: [Academia, Salud]
+categories: [Academia, Salud, Datos sensibles]
 image: "imagen.png"
 page-layout: article
 ---

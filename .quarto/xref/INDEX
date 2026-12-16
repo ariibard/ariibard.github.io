@@ -1,197 +1,197 @@
 {
   "about.qmd": {
-    "about.html": "792a9344"
+    "about.html": "755ac4bf"
   },
   "about_es.qmd": {
-    "about_es.html": "383033e4"
+    "about_es.html": "771696b1"
   },
   "curses.qmd": {
-    "curses.html": "cf0a5e91"
+    "curses.html": "088b7386"
   },
   "curses/2023-rparacientistassociales/index.qmd": {
-    "index.html": "146e6820"
+    "index.html": "a1caf2e2"
   },
   "curses/2024-brindis/index.qmd": {
-    "index.html": "080a8a23"
+    "index.html": "1b5c573f"
   },
   "curses/2024-dicenlosmedios/index.qmd": {
-    "index.html": "8ff63616"
+    "index.html": "f95f074b"
   },
   "curses/2024-runlam/index.qmd": {
-    "index.html": "efa9896f"
+    "index.html": "be9743e0"
   },
   "curses/2025-mastering-shiny-chapter/index.qmd": {
-    "index.html": "32edf261"
+    "index.html": "201d5f8c"
   },
   "curses/2025-mastering-shiny-welcome/index.qmd": {
-    "index.html": "4b73250c"
+    "index.html": "34cd1f9b"
   },
   "curses/2025-r-medicine/index.qmd": {
-    "index.html": "2c158fda"
+    "index.html": "4e487006"
   },
   "curses/2025-uflo-text-mining/index.qmd": {
-    "index.html": "ed9a942f"
+    "index.html": "15179fb6"
   },
   "curses/2025-webscrapping/index.qmd": {
-    "index.html": "6714450f"
+    "index.html": "9fc26c57"
   },
   "curses/2026-cv-positron/index.qmd": {
-    "index.html": "82f1b5bc"
+    "index.html": "7e368f05"
   },
   "cursos.qmd": {
-    "cursos.html": "e337a6e7"
+    "cursos.html": "9514bde8"
   },
   "cursos/2023-rparacientistassociales/index.qmd": {
-    "index.html": "4f9477c9"
+    "index.html": "f5c6ac40"
   },
   "cursos/2024-brindis/index.qmd": {
-    "index.html": "527af271"
+    "index.html": "d38528e0"
   },
   "cursos/2024-dicenlosmedios/index.qmd": {
-    "index.html": "20c8877f"
+    "index.html": "30bfedf6"
   },
   "cursos/2024-runlam/index.qmd": {
-    "index.html": "5f2e8d62"
+    "index.html": "c2294326"
   },
   "cursos/2025-mastering-shiny-chapter/index.qmd": {
-    "index.html": "165f5f00"
+    "index.html": "a4dca6b7"
   },
   "cursos/2025-mastering-shiny-welcome/index.qmd": {
-    "index.html": "54d155aa"
+    "index.html": "bd89aa9e"
   },
   "cursos/2025-r-medicine/index.qmd": {
-    "index.html": "8a63d7ba"
+    "index.html": "f0f3ce86"
   },
   "cursos/2025-uflo-text-mining/index.qmd": {
-    "index.html": "33f2013c"
+    "index.html": "3ecf7766"
   },
   "cursos/2025-webscrapping/index.qmd": {
-    "index.html": "0bd4460a"
+    "index.html": "2768da68"
   },
   "cursos/2026-cv-positron/index.qmd": {
-    "index.html": "d490f57b"
+    "index.html": "229fec3f"
   },
   "cv.qmd": {
-    "cv.html": "3d8b2af0"
+    "cv.html": "bf8452e2"
   },
   "index.qmd": {
-    "index.html": "aa030d07"
+    "index.html": "3cdb3b5f"
   },
   "index_en.qmd": {
-    "index_en.html": "24b5f50a"
+    "index_en.html": "52b43de5"
+  },
+  "maestria/2022-appsgoogle/index.qmd": {
+    "index.html": "50b4abfd"
+  },
+  "maestria/2023-intencion-voto/index.qmd": {
+    "index.html": "6ecd0393"
+  },
+  "maestria/2023-tablero-salud/index.qmd": {
+    "index.html": "f0d6e7e6"
+  },
+  "master/2022-apps-google/index.qmd": {
+    "index.html": "bfea97d3"
+  },
+  "master/2023-intencion-voto/index.qmd": {
+    "index.html": "847a970e"
+  },
+  "master/2023-tablero-salud/index.qmd": {
+    "index.html": "0c5a7a89"
   },
   "projects.qmd": {
-    "projects.html": "43792a12"
+    "projects.html": "4a0ce371"
   },
   "proyectos.qmd": {
-    "proyectos.html": "84364e8a"
+    "proyectos.html": "8fc704e6"
   },
   "publicaciones.qmd": {
-    "publicaciones.html": "7defda57"
+    "publicaciones.html": "9046a5e3"
   },
   "publicaciones/2021-clad/index.qmd": {
-    "index.html": "854d4777"
+    "index.html": "340b3ec0"
   },
   "publicaciones/2021-ponencia-saap/index.qmd": {
-    "index.html": "a3670f00"
-  },
-  "publicaciones/2022-appsgoogle/index.qmd": {
-    "index.html": "d95974b3"
+    "index.html": "fb286721"
   },
   "publicaciones/2022-capitulo-libro-cambiosycontinuidades/index.qmd": {
-    "index.html": "cc05de9d"
+    "index.html": "6acfdbc4"
   },
   "publicaciones/2022-guia-transparencia/index.qmd": {
-    "index.html": "958d3d18"
-  },
-  "publicaciones/2023-intencion-voto/index.qmd": {
-    "index.html": "0cd1f4c1"
+    "index.html": "85035b9b"
   },
   "publicaciones/2023-jornadas-socio/index.qmd": {
-    "index.html": "2296f3ed"
+    "index.html": "cceed4d6"
   },
   "publicaciones/2023-ponencia-saap/index.qmd": {
-    "index.html": "b4f38f3e"
+    "index.html": "9927779e"
   },
   "publicaciones/2023-tablero-dicenlosmedios/index.qmd": {
-    "index.html": "d991b339"
-  },
-  "publicaciones/2023-tablero-salud/index.qmd": {
-    "index.html": "fb465911"
+    "index.html": "a1fcc513"
   },
   "publicaciones/2023-transparencia/index.qmd": {
-    "index.html": "f4d5eb34"
+    "index.html": "301e4681"
   },
   "publicaciones/2024-jaiio/index.qmd": {
-    "index.html": "1eee1744"
+    "index.html": "01d87c97"
   },
   "publicaciones/2024-latinr/index.qmd": {
-    "index.html": "6e19131f"
+    "index.html": "2eef042e"
   },
   "publicaciones/2025-PDD/index.qmd": {
-    "index.html": "b175212a"
+    "index.html": "9889d06e"
   },
   "publicaciones/2025-autolesiones/index.qmd": {
-    "index.html": "ad087850"
+    "index.html": "46e2b2f2"
   },
   "publicaciones/2025-recupero-de-gastos/index.qmd": {
-    "index.html": "cfe77707"
+    "index.html": "aad256b3"
   },
   "publicaciones/2026-fecundidad/index.qmd": {
-    "index.html": "a1967260"
+    "index.html": "4d7f0dfd"
   },
   "publicaciones_en.qmd": {
-    "publicaciones_en.html": "bb82d19f"
+    "publicaciones_en.html": "ce7d6760"
   },
   "publications/2021-clad/index.qmd": {
-    "index.html": "8796fd0a"
+    "index.html": "794ba07a"
   },
   "publications/2021-ponencia-saap/index.qmd": {
-    "index.html": "4fd4a765"
-  },
-  "publications/2022-apps-google/index.qmd": {
-    "index.html": "523d1ca0"
+    "index.html": "a9e514ae"
   },
   "publications/2022-capitulo-libro-cambiosycontinuidades/index.qmd": {
-    "index.html": "94ea5aee"
+    "index.html": "19054fdc"
   },
   "publications/2022-guia-transparencia/index.qmd": {
-    "index.html": "51fbe80d"
-  },
-  "publications/2023-intencion-voto/index.qmd": {
-    "index.html": "a4ada069"
+    "index.html": "4a946450"
   },
   "publications/2023-jornadas-socio/index.qmd": {
-    "index.html": "4bc05615"
+    "index.html": "0faa8535"
   },
   "publications/2023-ponencia-saap/index.qmd": {
-    "index.html": "1ea2e041"
+    "index.html": "c8035447"
   },
   "publications/2023-tablero-dicen-los-medios/index.qmd": {
-    "index.html": "9d7d2c7d"
-  },
-  "publications/2023-tablero-salud/index.qmd": {
-    "index.html": "af9748c0"
+    "index.html": "94afc8ab"
   },
   "publications/2023-transparencia/index.qmd": {
-    "index.html": "6e112234"
+    "index.html": "720f2f59"
   },
   "publications/2024-jaiio/index.qmd": {
-    "index.html": "ab3a8915"
+    "index.html": "ab32050d"
   },
   "publications/2024-latinr/index.qmd": {
-    "index.html": "faba4e9b"
+    "index.html": "50410239"
   },
   "publications/2025-PDD/index.qmd": {
-    "index.html": "f2eee632"
+    "index.html": "7cb6071d"
   },
   "publications/2025-autolesiones/index.qmd": {
-    "index.html": "16afef45"
+    "index.html": "f8fe20c7"
   },
   "publications/2025-recupero-de-gastos/index.qmd": {
-    "index.html": "8696e2ac"
+    "index.html": "2f15cd51"
   },
   "publications/2026-fecundidad/index.qmd": {
-    "index.html": "c5659ef4"
+    "index.html": "6fdcd457"
   }
 }

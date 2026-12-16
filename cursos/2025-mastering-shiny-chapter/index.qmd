@@ -2,7 +2,7 @@
 title: User Feedback — Presentación en el Club de Lectura Mastering Shiny
 description: Betsy Cohen & Ariana Bardauil
 date: "2025-05-14"
-categories: [ShinyApps]
+categories: [Charla, Shiny, Comunidad]
 image: "imagen.png"
 page-layout: full
 title-block-banner: "#fff"

@@ -1,4 +1,5 @@
 ---
+lang: en
 title: "Hi, I'm Ari!"
 listing:
   contents: 
@@ -19,8 +20,8 @@ page-layout: full
 title-block-banner: false
 ---
 
-::: {.text-center .btn-group role="group" aria-label="About"}
-<a href="about.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button> </a> <a href="about_es.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button> </a>
+::: {.lang-switch}
+<a href="about_es.html">ES</a> · <a href="about.html" class="active">EN</a>
 :::
 
 **I'm a political scientist specialized in data science**, with postgraduate training in statistics and technical experience in analyzing social and health data. I’ve submitted my thesis for the **Master’s degree in Statistical Information Generation and Analysis (UNTREF)** and I’m pursuing a **Specialization in Remote Sensing and GIS (UNLu)**.

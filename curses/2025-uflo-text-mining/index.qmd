@@ -2,7 +2,7 @@
 title: Text Mining for Social Research  
 description: Introductory course on text processing with R, aimed at the social sciences.  
 date: "2025-04-07"  
-categories: [text mining, R, Quarto]  
+categories: [Course, NLP, R]
 image: "imagen.jpg"  
 page-layout: full  
 title-block-banner: "#fff"  

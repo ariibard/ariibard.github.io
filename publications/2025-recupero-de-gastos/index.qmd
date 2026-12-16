@@ -2,7 +2,7 @@
 title: "Automation of Cost Recovery in the Public Health System of the Autonomous City of Buenos Aires"
 author: "María Luz Guerrero Giménez & Ariana Bardauil"
 date: "2025-10-21"
-categories: [Academia, Health]
+categories: [Academia, Health, R]
 image: "imagen.png"
 page-layout: article
 ---

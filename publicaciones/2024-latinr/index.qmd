@@ -2,7 +2,7 @@
 title: "Experiencias en el uso de R para la automatización de procedimientos administrativos: el Recupero de gastos en el sistema público de salud de la Ciudad de Buenos Aires"
 author: "M. C. Nanton, Ariana Bardauil & M. Rodríguez Tablado"
 date: "2024-11-22"
-categories: [Academia, Salud]
+categories: [Academia, Salud, R]
 image: "imagen.png"
 page-layout: article
 ---

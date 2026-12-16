@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.9.30">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2023-07-25">
+<meta name="author" content="Ariana Bardauil">
 
-<title>Voting Intention Analysis in Buenos Aires and Córdoba – Ariana Bardauil</title>
+<title>Shiny App - Cobertura de Salud en CABA – Ariana Bardauil</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7736dc4aec21bc3e7d6278cf8ddcb683.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-19dd1d2dcfad0c522d26823806bf31e5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-bd7726f4fba438f379245117ac1d9b97.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -61,28 +61,28 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
   }
 }</script>
 
 
 <link rel="stylesheet" href="../../estilos/publis.css">
-<meta property="og:title" content="Voting Intention Analysis in Buenos Aires and Córdoba – Ariana Bardauil">
+<meta property="og:title" content="Shiny App - Cobertura de Salud en CABA – Ariana Bardauil">
 <meta property="og:description" content="">
-<meta property="og:image" content="ariibard.github.io/publications/2023-intencion-voto/imagen.png">
+<meta property="og:image" content="ariibard.github.io/maestria/2023-tablero-salud/imagen.png">
 <meta property="og:site_name" content="Ariana Bardauil">
-<meta property="og:image:height" content="360">
-<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="324">
+<meta property="og:image:width" content="823">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -96,8 +96,8 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Ariana Bardauil</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -157,12 +157,12 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
     
             <div class="quarto-title">
-            <h1 class="title">Voting Intention Analysis in Buenos Aires and Córdoba</h1>
+            <h1 class="title">Shiny App - Cobertura de Salud en CABA</h1>
 
             
                                     <div class="quarto-categories">
                                 <div class="quarto-category">R</div>
-                                <div class="quarto-category">Statistics</div>
+                                <div class="quarto-category">Shiny</div>
                             </div>
                                 </div>
         
@@ -170,11 +170,17 @@ ul.task-list li input[type="checkbox"] {
         
         <div class="quarto-title-meta">
 
+            <div>
+            <div class="quarto-title-meta-heading">Autor/a</div>
+            <div class="quarto-title-meta-contents">
+                     <p>Ariana Bardauil </p>
+                  </div>
+          </div>
             
             <div>
-            <div class="quarto-title-meta-heading">Published</div>
+            <div class="quarto-title-meta-heading">Fecha de publicación</div>
             <div class="quarto-title-meta-contents">
-              <p class="date">July 25, 2023</p>
+              <p class="date">17 de noviembre de 2023</p>
             </div>
           </div>
           
@@ -188,10 +194,10 @@ ul.task-list li input[type="checkbox"] {
 
 <p><img src="imagen.png" class="img-fluid"></p>
 <blockquote class="blockquote">
-<p>Analysis of voting intention for the 2015 elections</p>
+<p>Analizá la Cobertura de Salud en la Ciudad Autónoma de Buenos Aires (CABA)</p>
 </blockquote>
-<p>The aim of this project is to analyze voting intention based on two surveys conducted in Buenos Aires and Córdoba ahead of the <em>Open, Simultaneous, and Mandatory Primaries (PASO)</em> held on August 9, 2015. This work was developed for the course <em>Applied Electoral and Public Opinion Research I &amp; II</em> within the Master’s program in Statistical Information Generation and Analysis (UNTREF).</p>
-<p><a href="https://rpubs.com/arianabard/intencionvoto2015"> <button type="button" class="btn btn-primary float-end btn-sm">View the analysis</button> </a></p>
+<p>Este tablero fue elaborado como trabajo final de la materia&nbsp;<strong>Introducción al procesamiento, análisis y visualización interactiva de datos abiertos en salud</strong>&nbsp;de la&nbsp;<em>Maestría en Generación y Análisis de Información Estadística (UNTREF)</em>. Muestra información sobre la cobertura de salud en la Ciudad Autónoma de Buenos Aires (CABA) por comuna, año y sexo. El mismo fue elaborado a partir de&nbsp;<a href="https://www.estadisticaciudad.gob.ar/eyc/?p=83857"><strong>Datos Abiertos del GCBA</strong></a></p>
+<p><a href="https://ariana-bard.shinyapps.io/cobertura-salud-caba/"> <button type="button" class="btn btn-primary float-end btn-sm">Accedé a la Shiny</button></a></p>
 <p><br></p>
 
 
@@ -222,12 +228,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiado");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiado");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",

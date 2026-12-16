@@ -2,7 +2,7 @@
 title: "R for Social Scientists: R Workshop at the National University of La Matanza"
 author: "Ariana Bardauil"
 date: "2023-11-23"
-categories: [Teaching, R]
+categories: [Workshop, R]
 image: "imagen.jpg"
 ---
 Throughout this session, we will explore the use of R in the social sciences. No prior experience in programming or data analysis is required, as this workshop is designed for everyone — from complete beginners to those with some background.

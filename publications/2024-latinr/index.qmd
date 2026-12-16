@@ -2,7 +2,7 @@
 title: "Experiences Using R for the Automation of Administrative Procedures: Cost Recovery in the Public Health System of the City of Buenos Aires"
 author: "M. C. Nanton, Ariana Bardauil & M. Rodríguez Tablado"
 date: "2024-11-22"
-categories: [Academia, Health]
+categories: [Academia, Health, R]
 image: "imagen.png"
 page-layout: article
 ---

@@ -1,4 +1,5 @@
 ---
+lang: en
 title: "Ariana Bardauil"
 image: imagenes/ari.jpg
 about:
@@ -15,16 +16,24 @@ about:
       href: mailto:arianabardauil@gmail.com
 ---
 
-Political scientist specialized in data science.
-
-University lecturer at [**UNLaM**](https://www.unlam.edu.ar/), [**UBA**](https://www.sociales.uba.ar/posgrados/paecis/) & [**UFLO**](https://www.uflouniversidad.edu.ar/).\
-
-Co-organizer of [R en Buenos Aires](https://renbaires.github.io/) and coordinator of the [Núcleo de Innovación Social](https://nucleodeinnovacionsocial.com.ar/)
-
-::: {.btn-group role="group" aria-label="About"}
-<a href="index_en.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="index.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="index.html">ES</a> · <a href="index_en.html" class="active">EN</a>
 :::
 
+::: {.home-lead}
+**Senior data analyst** at Buenos Aires City's Ministry of Health and **university lecturer**.
+
+I work with health data in the public sector: with R and SQL I turn electronic health records into useful information for health management. I teach data analysis and text mining at [UBA](https://www.sociales.uba.ar/posgrados/paecis/), [UFLO](https://www.uflouniversidad.edu.ar/) and [UNLaM](https://www.unlam.edu.ar/), and help organize [R en Buenos Aires](https://renbaires.github.io/).
+:::
+
+```{=html}
+<div class="home-cards">
+<a class="home-card" href="publicaciones_en.html#category=Health"><div class="home-card-title">Health data</div><div class="home-card-text">Electronic health records, management indicators and sensitive data protection.</div></a>
+<a class="home-card" href="publicaciones_en.html#category=NLP"><div class="home-card-title">Text mining</div><div class="home-card-text">Media and free-text analysis in R, from scraping to Shiny apps.</div></a>
+<a class="home-card" href="curses.html"><div class="home-card-title">Teaching</div><div class="home-card-text">Courses, workshops and talks, with all materials on GitHub.</div></a>
+</div>
+```
+
 ::: {style="text-align: right"}
-[See more →](about.html)
+[More about me →](about.html)
 :::

@@ -2,7 +2,7 @@
 title: "Evaluation Strategy of the Proactive Transparency Index"
 author: "Emiliano Arena, Ariana Bardauil & Catalina Byrne"
 date: "2023-09-10"
-categories: [Proactive transparency, Access to public information]
+categories: [Transparency, Public policy]
 image: "imagen.png"
 page-layout: article
 ---

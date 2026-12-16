@@ -2,7 +2,7 @@
 title: "Automatización del recupero de gastos del sistema público de salud de la Ciudad Autónoma de Buenos Aires"
 author: "María Luz Guerrero Giménez & Ariana Bardauil"
 date: "2025-10-21"
-categories: [Academia, Salud]
+categories: [Academia, Salud, R]
 image: "imagen.png"
 page-layout: article
 ---

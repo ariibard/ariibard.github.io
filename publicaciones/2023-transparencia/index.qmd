@@ -2,7 +2,7 @@
 title: "Estrategia de evaluación del Índice de Transparencia Activa"
 author: "Emiliano Arena, Ariana Bardauil & Catalina Byrne"
 date: "2023-09-10"
-categories: [Transparencia activa, Acceso a la información pública]
+categories: [Transparencia, Políticas públicas]
 image: "imagen.png"
 page-layout: article
 ---

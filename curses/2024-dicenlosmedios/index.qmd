@@ -2,7 +2,7 @@
 title: "Big Data, Digital Media, and Self-Management: How to Work with Millions of News Articles"  
 author: "Manuel Iglesias, Joaquín Lovizio Ramos, Ariana Bardauil, Santiago Marta, and Sofía Rubinstein"  
 date: "2024-12-02"  
-categories: [Dicen los Medios, NLP, talk]  
+categories: [Talk, NLP]
 image: "participantes.jpg"  
 ---
 

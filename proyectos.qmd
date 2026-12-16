@@ -5,10 +5,16 @@ home: true
 title-block-banner: "#fff"
 page-layout: full
 css: estilos/proyectos.css
+listing:
+  contents:
+    - /maestria
+  template: estilos/listing.ejs
+  sort: "date desc"
+  categories: false
 ---
 
-::: {.btn-group role="group" aria-label="About" .center}
-<a href="projects.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="proyectos.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="proyectos.html" class="active">ES</a> · <a href="projects.html">EN</a>
 :::
 
 
@@ -44,3 +50,9 @@ Coordinación y diseño de estrategias para el desarrollo de proyectos de innova
 
 :::
 
+## Proyectos de la maestría
+
+Trabajos que hice durante la Maestría en Generación y Análisis de Información Estadística (UNTREF).
+
+::: {#listing-listing}
+:::

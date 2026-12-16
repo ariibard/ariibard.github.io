@@ -1,0 +1,5 @@
+format:
+  html:
+    template-partials:
+      - ../estilos/title-block.html
+lang: en

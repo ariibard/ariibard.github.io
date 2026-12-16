@@ -15,8 +15,8 @@ toc-location: right
 toc-title: Contents
 css: estilos/proyectos.css
 ---
-::: {.btn-group role="group" aria-label="About" .center}
-<a href="curses.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="cursos.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="cursos.html" class="active">ES</a> · <a href="curses.html">EN</a>
 :::
 
 ::: {#cursos}

@@ -19,8 +19,8 @@ page-layout: full
 title-block-banner: false
 ---
 
-::: {.text-center .btn-group role="group" aria-label="About"}
-<a href="about.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button> </a> <a href="about_es.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button> </a>
+::: {.lang-switch}
+<a href="about_es.html" class="active">ES</a> · <a href="about.html">EN</a>
 :::
 
 **Soy politóloga especializada en ciencia de datos**, con formación de posgrado en estadística y experiencia técnica en el análisis de datos sociales y sanitarios. Entregué mi tesis de la **Maestría en Generación y Análisis de Información Estadística (UNTREF)** y curso la **Especialización en Teledetección y SIG (UNLu)**.

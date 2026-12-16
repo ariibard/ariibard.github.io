@@ -2,7 +2,7 @@
 title: "R en Red: ARcenso, Opportunities, and Community"  
 author: "Andrea Gomez Vargas, Betsabe Cohen, Emanuel Ciardullo, María Nanton, Jesica Formoso, Ariana Bardauil"  
 date: "2024-12-20"  
-categories: [quarto, talk, R, community]  
+categories: [Talk, R, Community]
 image: "participantes.jpg"  
 ---
 

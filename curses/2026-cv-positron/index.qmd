@@ -2,7 +2,7 @@
 title: "Build Your CV in Positron"
 author: "Ariana Bardauil"
 date: "2026-03-19"
-categories: [Workshop, R]
+categories: [Workshop, R, Quarto]
 page-layout: article
 ---
 

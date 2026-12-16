@@ -2,7 +2,7 @@
 title: Minería de texto para la investigación social
 description: Curso introductorio al procesamiento de texto con R, orientado a las ciencias sociales.
 date: "2025-04-07"
-categories: [text mining, R, Quarto]
+categories: [Curso, NLP, R]
 image: "imagen.jpg"
 page-layout: full
 title-block-banner: "#fff"

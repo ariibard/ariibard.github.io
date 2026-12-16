@@ -2,7 +2,7 @@
 title: "Strategies and Procedures for the Protection of Personal Data in Products Containing Health Information"
 author: "Maria Cecilia Palermo, Ariana Bardauil, Maria Cristina Nanton, Sabrina Laura López, María Belén Islas"
 date: "2024-10-10"
-categories: [Sensitive data, Health, Access to public information]
+categories: [Academia, Health, Sensitive data]
 image: "jaiio.jpg"
 page-layout: article
 ---

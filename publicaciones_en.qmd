@@ -1,4 +1,5 @@
 ---
+lang: en
 title: Publications
 description: Here you can find some of the work I've been developing—many of which I’ve shared at events or in collaboration with other people and teams.
 home: true
@@ -16,8 +17,8 @@ toc-title: Contents
 css: estilos/proyectos.css
 ---
 
-::: {.btn-group role="group" aria-label="About" .center}
-<a href="publicaciones_en.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Read in english</button></a> <a href="publicaciones.html"><button type="button" class="btn btn-primary me-md-2 btn-sm">Leer en español</button></a>
+::: {.lang-switch .center}
+<a href="publicaciones.html">ES</a> · <a href="publicaciones_en.html" class="active">EN</a>
 :::
 
 ::: {#publications}

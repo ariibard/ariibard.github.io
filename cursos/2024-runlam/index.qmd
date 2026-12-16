@@ -2,7 +2,7 @@
 title: "R para la demografía social: un taller aplicado a la EPH"
 author: "Andrea Gomez Vargas, Betsabe Cohen & Ariana Bardauil"
 date: "2024-10-29"
-categories: [taller, R]
+categories: [Taller, R]
 image: "image.png"
 ---
 
